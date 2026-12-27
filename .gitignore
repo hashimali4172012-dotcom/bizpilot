@@ -1,0 +1,5 @@
+# Local secrets — never commit or deploy
+.env
+.env.*
+.vercel
+node_modules

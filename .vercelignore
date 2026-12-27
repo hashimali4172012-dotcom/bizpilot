@@ -1,0 +1,5 @@
+.env
+.env.*
+worker.js
+.git
+.vercel

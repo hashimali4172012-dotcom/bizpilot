@@ -1,0 +1,1911 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BizPilot AI — Turn Any Idea Into a Viral Cash-Flowing Business</title>
+  <meta name="description" content="Type any niche or skill. BizPilot AI uses Google Gemini to generate a complete monetization plan, viral TikTok/Reels hooks, and an automated workflow in seconds." />
+  <meta name="theme-color" content="#05060f" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%236366f1'/%3E%3Cpath d='M13 3 4.5 13.5h6l-1 7.5 8.5-10.5h-6l1-7.5z' fill='%23fff'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>document.documentElement.classList.add('js');</script>
+  <style>
+    /* ---------- Base ---------- */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; }
+
+    :root {
+      --bg: #05060f;
+      --surface: rgba(255, 255, 255, 0.03);
+      --surface-2: rgba(255, 255, 255, 0.06);
+      --border: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(255, 255, 255, 0.16);
+      --text: #eef2ff;
+      --text-soft: #c7d0e8;
+      --muted: #8e9ab8;
+      --indigo: #6366f1;
+      --indigo-light: #818cf8;
+      --violet: #8b5cf6;
+      --cyan: #22d3ee;
+      --emerald: #34d399;
+      --amber: #fbbf24;
+      --rose: #fb7185;
+      --grad-brand: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #22d3ee 100%);
+      --grad-btn: linear-gradient(135deg, #6366f1 0%, #7c3aed 55%, #a855f7 100%);
+      --grad-text: linear-gradient(100deg, #a5b4fc 0%, #c4b5fd 30%, #67e8f9 65%, #a5b4fc 100%);
+      --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+      --font-serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+      --container: 1140px;
+      --nav-h: 72px;
+    }
+
+    html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-h) + 16px); -webkit-text-size-adjust: 100%; }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      overflow-x: hidden;
+      min-height: 100vh;
+      -webkit-tap-highlight-color: transparent;
+    }
+    body.no-scroll { overflow: hidden; }
+
+    ::selection { background: rgba(99, 102, 241, 0.55); color: #fff; }
+    ::-webkit-scrollbar { width: 10px; height: 10px; }
+    ::-webkit-scrollbar-track { background: #070917; }
+    ::-webkit-scrollbar-thumb { background: #262c4d; border-radius: 999px; border: 2px solid #070917; }
+    ::-webkit-scrollbar-thumb:hover { background: #3a4270; }
+
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font: inherit; color: inherit; }
+    button { cursor: pointer; background: none; border: 0; padding: 0; }
+    img, svg { display: block; }
+    [hidden] { display: none !important; }
+
+    :focus-visible { outline: 2px solid var(--indigo-light); outline-offset: 3px; border-radius: 8px; }
+
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+
+    /* ---------- Ambient background ---------- */
+    .bg-scene {
+      position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none;
+      background: radial-gradient(1200px 620px at 50% -10%, rgba(99, 102, 241, 0.17), transparent 60%), var(--bg);
+    }
+    .bg-scene::before {
+      content: ""; position: absolute; inset: 0;
+      background-image:
+        linear-gradient(rgba(148, 163, 255, 0.055) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(148, 163, 255, 0.055) 1px, transparent 1px);
+      background-size: 56px 56px;
+      -webkit-mask-image: radial-gradient(ellipse 85% 60% at 50% 0%, #000 35%, transparent 100%);
+      mask-image: radial-gradient(ellipse 85% 60% at 50% 0%, #000 35%, transparent 100%);
+    }
+    .orb { position: absolute; border-radius: 50%; filter: blur(110px); opacity: 0.5; will-change: transform; }
+    .orb-1 { width: 560px; height: 560px; top: -180px; left: -120px; background: radial-gradient(circle at 30% 30%, #6366f1, transparent 65%); animation: drift1 22s ease-in-out infinite alternate; }
+    .orb-2 { width: 620px; height: 620px; top: -220px; right: -180px; background: radial-gradient(circle at 60% 40%, #8b5cf6, transparent 65%); animation: drift2 26s ease-in-out infinite alternate; }
+    .orb-3 { width: 480px; height: 480px; top: 42%; left: 55%; background: radial-gradient(circle at 50% 50%, #0ea5e9, transparent 65%); opacity: 0.26; animation: drift3 30s ease-in-out infinite alternate; }
+    .orb-4 { width: 420px; height: 420px; bottom: -140px; left: 6%; background: radial-gradient(circle at 50% 50%, #10b981, transparent 65%); opacity: 0.15; animation: drift2 28s ease-in-out infinite alternate-reverse; }
+    @keyframes drift1 { to { transform: translate(80px, 60px) scale(1.1); } }
+    @keyframes drift2 { to { transform: translate(-90px, 70px) scale(1.08); } }
+    @keyframes drift3 { to { transform: translate(-70px, -60px) scale(1.15); } }
+
+    /* ---------- Layout helpers ---------- */
+    .container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: 24px; }
+    .section { padding: 100px 0; position: relative; }
+    .section-head { max-width: 700px; margin: 0 auto 60px; text-align: center; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px;
+      font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+      color: #a5b4fc; background: rgba(99, 102, 241, 0.1); border: 1px solid rgba(129, 140, 248, 0.28);
+      margin-bottom: 18px;
+    }
+    .section-title { font-size: clamp(2rem, 4.2vw, 2.9rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1.12; margin-bottom: 16px; }
+    .section-sub { color: var(--muted); font-size: 1.05rem; line-height: 1.7; }
+    .grad-text {
+      background: var(--grad-text); background-size: 200% auto;
+      -webkit-background-clip: text; background-clip: text;
+      color: transparent; -webkit-text-fill-color: transparent;
+      animation: hueSlide 8s linear infinite alternate;
+    }
+    @keyframes hueSlide { to { background-position: 100% center; } }
+
+    /* ---------- Buttons ---------- */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      font-weight: 700; font-size: 0.92rem; border-radius: 14px; padding: 12px 20px;
+      transition: transform 0.2s ease, box-shadow 0.25s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, filter 0.2s ease;
+      white-space: nowrap; user-select: none;
+    }
+    .btn svg { width: 18px; height: 18px; flex: none; }
+    .btn:disabled { opacity: 0.7; cursor: not-allowed; }
+    .btn-primary {
+      position: relative; overflow: hidden; color: #fff; background: var(--grad-btn);
+      box-shadow: 0 10px 28px -8px rgba(124, 58, 237, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    }
+    .btn-primary::after {
+      content: ""; position: absolute; inset: 0; pointer-events: none;
+      background: linear-gradient(110deg, transparent 25%, rgba(255, 255, 255, 0.28) 50%, transparent 75%);
+      transform: translateX(-120%); transition: transform 0.7s ease;
+    }
+    .btn-primary:hover:not(:disabled) {
+      transform: translateY(-2px); filter: brightness(1.08);
+      box-shadow: 0 16px 36px -8px rgba(124, 58, 237, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+    }
+    .btn-primary:hover:not(:disabled)::after { transform: translateX(120%); }
+    .btn-primary:active:not(:disabled) { transform: translateY(0); }
+    .btn-ghost { color: var(--text-soft); background: var(--surface-2); border: 1px solid var(--border); }
+    .btn-ghost:hover { background: rgba(255, 255, 255, 0.09); border-color: var(--border-strong); color: #fff; transform: translateY(-1px); }
+    .btn-lg { padding: 15px 24px; font-size: 0.98rem; border-radius: 15px; }
+    .btn-block { width: 100%; }
+
+    .spinner {
+      width: 18px; height: 18px; border-radius: 50%; flex: none;
+      border: 2px solid rgba(255, 255, 255, 0.35); border-top-color: #fff;
+      animation: spin 0.7s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* ---------- Navbar ---------- */
+    .nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 50; height: var(--nav-h);
+      background: rgba(5, 6, 15, 0.72);
+      backdrop-filter: blur(18px) saturate(160%); -webkit-backdrop-filter: blur(18px) saturate(160%);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    .nav-inner { height: var(--nav-h); display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.22rem; letter-spacing: -0.02em; flex: none; }
+    .brand-mark {
+      width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center; color: #fff;
+      background: var(--grad-brand);
+      box-shadow: 0 8px 22px -6px rgba(99, 102, 241, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+    }
+    .brand-mark svg { width: 20px; height: 20px; fill: currentColor; }
+    .brand-ai {
+      background: linear-gradient(90deg, #818cf8, #22d3ee);
+      -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent;
+    }
+    .nav-links { display: flex; align-items: center; gap: 4px; }
+    .nav-links a { padding: 8px 14px; border-radius: 10px; font-size: 0.9rem; font-weight: 600; color: var(--muted); transition: color 0.2s ease, background-color 0.2s ease; }
+    .nav-links a:hover { color: #fff; background: rgba(255, 255, 255, 0.05); }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+
+    .key-btn {
+      display: inline-flex; align-items: center; gap: 7px; padding: 8px 13px; border-radius: 12px;
+      font-size: 0.78rem; font-weight: 700; color: #fcd34d; white-space: nowrap;
+      background: rgba(251, 191, 36, 0.08); border: 1px solid rgba(251, 191, 36, 0.32);
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    }
+    .key-btn svg { width: 14px; height: 14px; }
+    .key-btn:hover { background: rgba(251, 191, 36, 0.16); }
+    .key-btn.is-connected { color: #6ee7b7; background: rgba(52, 211, 153, 0.08); border-color: rgba(52, 211, 153, 0.32); }
+    .key-btn.is-connected:hover { background: rgba(52, 211, 153, 0.16); }
+
+    .credit-chip {
+      display: inline-flex; align-items: center; gap: 7px; padding: 8px 14px; border-radius: 999px;
+      background: rgba(255, 255, 255, 0.035); border: 1px solid var(--border);
+      font-size: 0.78rem; color: var(--muted); white-space: nowrap;
+    }
+    .credit-chip strong { color: var(--emerald); font-weight: 800; }
+    .credit-chip strong.is-low { color: var(--rose); }
+    .credit-chip.is-demo strong { color: #fcd34d; }
+    .credit-chip.is-demo .credit-dot { background: #fbbf24; box-shadow: 0 0 10px #fbbf24; }
+    .credit-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--emerald); box-shadow: 0 0 10px var(--emerald); }
+    .btn-nav { padding: 9px 16px; font-size: 0.82rem; border-radius: 12px; }
+    .btn-nav svg { width: 15px; height: 15px; }
+
+    /* ---------- Hero ---------- */
+    .hero { padding: calc(var(--nav-h) + 80px) 0 100px; position: relative; }
+    .hero-inner { max-width: 900px; margin-inline: auto; text-align: center; }
+    .hero-badge {
+      display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px;
+      padding: 8px 16px; border-radius: 999px; margin-bottom: 28px;
+      background: rgba(99, 102, 241, 0.1); border: 1px solid rgba(129, 140, 248, 0.28);
+      font-size: 0.8rem; font-weight: 600; color: #c7d2fe;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+      backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+      animation: fadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    .hero-badge-sep { opacity: 0.45; }
+    .pulse-dot { position: relative; width: 8px; height: 8px; border-radius: 50%; background: var(--emerald); flex: none; }
+    .pulse-dot::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: var(--emerald); animation: ping 1.8s cubic-bezier(0, 0, 0.2, 1) infinite; }
+    @keyframes ping { 75%, 100% { transform: scale(2.6); opacity: 0; } }
+
+    .hero h1 {
+      font-size: clamp(2.55rem, 6.4vw, 4.4rem); font-weight: 800; letter-spacing: -0.035em; line-height: 1.06;
+      margin-bottom: 24px; animation: fadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.08s both;
+    }
+    .serif-accent { font-family: var(--font-serif); font-weight: 400; font-style: italic; letter-spacing: 0; color: #e0e7ff; }
+    .hero-sub {
+      font-size: clamp(1rem, 1.6vw, 1.13rem); color: var(--muted); max-width: 640px; margin: 0 auto 40px; line-height: 1.72;
+      animation: fadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.16s both;
+    }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+
+    /* ---------- Generator card ---------- */
+    .generator {
+      position: relative; max-width: 760px; margin: 0 auto; padding: 1px; border-radius: 28px; text-align: left;
+      background: linear-gradient(160deg, rgba(129, 140, 248, 0.55), rgba(255, 255, 255, 0.07) 32%, rgba(34, 211, 238, 0.4) 100%);
+      box-shadow: 0 40px 100px -30px rgba(0, 0, 0, 0.85), 0 0 90px -30px rgba(99, 102, 241, 0.55);
+      animation: fadeUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.24s both;
+    }
+    .generator-inner {
+      border-radius: 27px; padding: 28px;
+      background: linear-gradient(180deg, rgba(15, 19, 40, 0.95), rgba(8, 10, 24, 0.97));
+      backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+    }
+
+    .field-label {
+      display: flex; align-items: center; gap: 7px; margin-bottom: 8px;
+      font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+    }
+    .field-label svg { width: 14px; height: 14px; color: var(--indigo-light); flex: none; }
+
+    .input, .select {
+      width: 100%; height: 48px; padding: 0 16px; border-radius: 14px;
+      background: rgba(4, 6, 16, 0.75); border: 1px solid rgba(255, 255, 255, 0.09);
+      color: var(--text); font-size: 0.95rem;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+    }
+    .input::placeholder { color: #5b6688; }
+    .input:hover, .select:hover { border-color: rgba(255, 255, 255, 0.17); }
+    .input:focus, .select:focus {
+      outline: none; border-color: var(--indigo-light);
+      box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.18); background: rgba(4, 6, 16, 0.95);
+    }
+    .select {
+      appearance: none; -webkit-appearance: none; padding-right: 42px; cursor: pointer;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+      background-repeat: no-repeat; background-position: right 16px center; background-size: 16px;
+    }
+    .select option { background: #0b0f24; color: var(--text); }
+    .input-lg, .select-lg { height: 54px; font-size: 0.97rem; }
+    .input-lg { padding: 0 18px; }
+    .select-lg { padding: 0 44px 0 18px; }
+
+    .gen-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 14px; align-items: end; margin-top: 18px; }
+    .gen-btn { min-width: 216px; height: 54px; }
+
+    /* ---------- Result ---------- */
+    .result { margin-top: 24px; padding-top: 22px; border-top: 1px solid rgba(255, 255, 255, 0.08); }
+    .result.is-visible { animation: rise 0.5s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    .result-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; flex-wrap: wrap; }
+    .result-status {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 0.73rem; font-weight: 800; letter-spacing: 0.11em; text-transform: uppercase; color: var(--emerald);
+    }
+    .result-status::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--emerald); box-shadow: 0 0 12px var(--emerald); }
+    .result-status.is-demo { color: #fcd34d; }
+    .result-status.is-demo::before { background: #fbbf24; box-shadow: 0 0 12px #fbbf24; }
+    .demo-note {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px;
+      margin-bottom: 14px; padding: 11px 14px; border-radius: 12px;
+      font-size: 0.8rem; line-height: 1.55; color: #fde68a; text-align: left;
+      background: rgba(251, 191, 36, 0.08); border: 1px solid rgba(251, 191, 36, 0.24);
+    }
+    .demo-note[hidden] { display: none; }
+    .demo-note button { color: #fef3c7; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+    .share-btn {
+      display: inline-flex; align-items: center; gap: 7px; padding: 8px 13px; border-radius: 10px;
+      font-size: 0.76rem; font-weight: 600; color: #c7d2fe;
+      background: rgba(99, 102, 241, 0.12); border: 1px solid rgba(129, 140, 248, 0.26);
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+    .share-btn:hover { background: rgba(99, 102, 241, 0.24); color: #fff; border-color: rgba(129, 140, 248, 0.5); }
+    .share-btn svg { width: 14px; height: 14px; }
+
+    .ai-output {
+      background: rgba(3, 5, 14, 0.72); border: 1px solid rgba(255, 255, 255, 0.07); border-radius: 16px;
+      padding: 22px 24px; font-size: 0.93rem; line-height: 1.72; max-height: 540px; overflow-y: auto; overscroll-behavior: contain;
+    }
+    .ai-output h3, .ai-output h4 {
+      color: #e0e7ff; font-weight: 700; font-size: 1.02rem; line-height: 1.4; letter-spacing: -0.01em;
+      margin: 1.5rem 0 0.5rem; padding-left: 12px;
+      border-left: 3px solid transparent;
+      border-image: linear-gradient(180deg, #818cf8, #22d3ee) 1;
+    }
+    .ai-output h3:first-child, .ai-output h4:first-child { margin-top: 0; }
+    .ai-output h5 { color: #e0e7ff; font-size: 0.96rem; margin: 1.2rem 0 0.4rem; }
+    .ai-output p { color: #cbd5ea; margin-bottom: 0.75rem; }
+    .ai-output ul, .ai-output ol { padding-left: 1.3rem; margin-bottom: 0.85rem; color: #c3cde6; }
+    .ai-output li { margin-bottom: 0.45rem; }
+    .ai-output li::marker { color: #818cf8; }
+    .ai-output strong { color: #fff; font-weight: 700; }
+    .ai-output code { background: rgba(129, 140, 248, 0.14); color: #c7d2fe; padding: 2px 6px; border-radius: 6px; font-size: 0.86em; }
+    .ai-output blockquote { border-left: 3px solid rgba(129, 140, 248, 0.5); padding-left: 14px; color: var(--muted); margin-bottom: 0.75rem; }
+    .ai-output > :last-child { margin-bottom: 0; }
+
+    /* ---------- Trust row ---------- */
+    .trust-row {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 26px; margin-top: 26px;
+      font-size: 0.84rem; color: var(--muted);
+      animation: fadeUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.32s both;
+    }
+    .trust-row span { display: inline-flex; align-items: center; gap: 7px; }
+    .trust-row svg { width: 15px; height: 15px; color: var(--emerald); flex: none; }
+
+    /* ---------- Features ---------- */
+    #features { padding-bottom: 36px; }
+    #how-it-works { padding-top: 44px; }
+    .feature-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+    .feature-card {
+      position: relative; overflow: hidden; padding: 28px; border-radius: 22px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.015));
+      border: 1px solid var(--border);
+      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+    .feature-card::before {
+      content: ""; position: absolute; top: 0; left: 24px; right: 24px; height: 1px; opacity: 0;
+      background: linear-gradient(90deg, transparent, var(--tint, #818cf8), transparent);
+      transition: opacity 0.3s ease;
+    }
+    .feature-card:hover {
+      transform: translateY(-5px); border-color: rgba(255, 255, 255, 0.15);
+      box-shadow: 0 24px 50px -22px rgba(0, 0, 0, 0.8), 0 0 60px -28px var(--tint, #818cf8);
+    }
+    .feature-card:hover::before { opacity: 0.9; }
+    .feature-icon {
+      width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; margin-bottom: 18px;
+      background: color-mix(in srgb, var(--tint, #818cf8) 14%, transparent);
+      border: 1px solid color-mix(in srgb, var(--tint, #818cf8) 32%, transparent);
+      color: var(--tint, #818cf8);
+      box-shadow: 0 10px 24px -12px var(--tint, #818cf8);
+    }
+    .feature-icon svg { width: 22px; height: 22px; }
+    .feature-card h3 { font-size: 1.08rem; font-weight: 700; letter-spacing: -0.01em; margin-bottom: 8px; }
+    .feature-card p { font-size: 0.9rem; color: var(--muted); line-height: 1.66; }
+    .tag {
+      position: absolute; top: 22px; right: 22px; padding: 4px 9px; border-radius: 999px;
+      font-size: 0.62rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase;
+      color: #fcd34d; background: rgba(251, 191, 36, 0.1); border: 1px solid rgba(251, 191, 36, 0.3);
+    }
+
+    /* ---------- Steps ---------- */
+    .steps {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px;
+      padding: 28px 18px; border-radius: 24px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0.015));
+      border: 1px solid var(--border);
+    }
+    .step { display: flex; align-items: flex-start; gap: 16px; padding: 6px 18px; }
+    .step + .step { border-left: 1px solid var(--border); }
+    .step-num {
+      flex: none; font-size: 1.5rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; font-variant-numeric: tabular-nums;
+      background: var(--grad-text); background-size: 200% auto;
+      -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent;
+    }
+    .step h4 { font-size: 0.98rem; font-weight: 700; margin-bottom: 4px; }
+    .step p { font-size: 0.86rem; color: var(--muted); line-height: 1.62; }
+
+    /* ---------- Pricing ---------- */
+    .pricing::before {
+      content: ""; position: absolute; inset: 0; pointer-events: none;
+      background: radial-gradient(620px 320px at 50% 28%, rgba(99, 102, 241, 0.13), transparent 70%);
+    }
+    .price-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; max-width: 900px; margin: 0 auto; align-items: stretch; }
+    .price-card {
+      position: relative; display: flex; flex-direction: column; padding: 34px; border-radius: 26px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.015));
+      border: 1px solid var(--border);
+    }
+    .price-card h3 { font-size: 1.2rem; font-weight: 800; letter-spacing: -0.01em; }
+    .price-desc { font-size: 0.88rem; color: var(--muted); margin-top: 6px; }
+    .price-note { font-size: 0.76rem; font-weight: 700; letter-spacing: 0.03em; color: #fcd34d; margin-top: 8px; }
+    .price-amount { display: flex; align-items: baseline; gap: 6px; margin: 26px 0 24px; }
+    .price-amount .num { font-size: 3.2rem; font-weight: 800; letter-spacing: -0.04em; line-height: 1; }
+    .price-amount .per { color: var(--muted); font-size: 0.88rem; }
+    .price-features { list-style: none; padding: 0; margin: 0 0 30px; display: grid; gap: 13px; flex: 1; align-content: start; }
+    .price-features li { display: flex; align-items: flex-start; gap: 11px; font-size: 0.9rem; color: var(--text-soft); line-height: 1.5; }
+    .price-features svg { width: 18px; height: 18px; flex: none; margin-top: 1px; color: var(--emerald); }
+    .price-features strong { color: #fff; }
+
+    .price-card.pro {
+      border: 1px solid transparent;
+      background:
+        radial-gradient(120% 70% at 50% 0%, rgba(99, 102, 241, 0.38), transparent 62%) padding-box,
+        linear-gradient(180deg, #151a3f, #0a0d20 72%) padding-box,
+        linear-gradient(140deg, #a5b4fc, #a855f7 45%, #22d3ee) border-box;
+      box-shadow: 0 34px 90px -34px rgba(99, 102, 241, 0.65);
+    }
+    .price-card.pro .price-desc { color: #c7d2fe; opacity: 0.85; }
+    .price-card.pro .price-features svg { color: #a5b4fc; }
+    .popular-badge {
+      position: absolute; top: -13px; left: 50%; transform: translateX(-50%);
+      padding: 5px 14px; border-radius: 999px; white-space: nowrap;
+      font-size: 0.64rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #fff;
+      background: linear-gradient(90deg, #6366f1, #a855f7 50%, #22d3ee); background-size: 200% auto;
+      box-shadow: 0 8px 22px -6px rgba(139, 92, 246, 0.8);
+      animation: badgeShift 5s ease-in-out infinite alternate;
+    }
+    @keyframes badgeShift { to { background-position: 100% center; } }
+
+    /* ---------- FAQ ---------- */
+    .faq-list { max-width: 780px; margin: 0 auto; display: grid; gap: 12px; }
+    .faq-item {
+      border-radius: 18px; overflow: hidden;
+      background: rgba(255, 255, 255, 0.03); border: 1px solid var(--border);
+      transition: border-color 0.25s ease, background-color 0.25s ease;
+    }
+    .faq-item[open] { background: rgba(255, 255, 255, 0.045); border-color: rgba(129, 140, 248, 0.38); }
+    .faq-item summary {
+      list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      padding: 19px 22px; font-weight: 700; font-size: 0.98rem; color: var(--text);
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-icon {
+      flex: none; width: 28px; height: 28px; border-radius: 9px; display: grid; place-items: center;
+      color: #a5b4fc; background: rgba(99, 102, 241, 0.12); border: 1px solid rgba(129, 140, 248, 0.26);
+      transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+    }
+    .faq-icon svg { width: 15px; height: 15px; }
+    .faq-item[open] .faq-icon { transform: rotate(45deg); background: rgba(99, 102, 241, 0.3); color: #fff; }
+    .faq-body { padding: 0 22px 20px; color: var(--muted); font-size: 0.92rem; line-height: 1.72; max-width: 66ch; }
+    .faq-body a { color: #a5b4fc; text-decoration: underline; text-underline-offset: 3px; }
+    .faq-body a:hover { color: #c7d2fe; }
+
+    /* ---------- Footer ---------- */
+    .footer { border-top: 1px solid rgba(255, 255, 255, 0.06); padding: 64px 0 32px; background: linear-gradient(180deg, transparent, rgba(99, 102, 241, 0.06)); }
+    .footer-grid { display: grid; grid-template-columns: 1.8fr 1fr 1fr; gap: 48px; margin-bottom: 48px; }
+    .footer-brand p { color: var(--muted); font-size: 0.9rem; margin-top: 16px; max-width: 340px; line-height: 1.7; }
+    .footer-col h5 { font-size: 0.74rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #a5b4fc; margin-bottom: 14px; }
+    .footer-col a, .footer-link { display: block; color: var(--muted); font-size: 0.9rem; padding: 5px 0; text-align: left; transition: color 0.2s ease; }
+    .footer-col a:hover, .footer-link:hover { color: #fff; }
+    .footer-bottom {
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
+      padding-top: 26px; border-top: 1px solid rgba(255, 255, 255, 0.06);
+      font-size: 0.82rem; color: #6b7699;
+    }
+
+    /* ---------- Chat widget ---------- */
+    .chat-widget { position: fixed; right: 24px; bottom: 24px; z-index: 60; display: flex; flex-direction: column; align-items: flex-end; gap: 14px; }
+    .chat-toggle {
+      display: inline-flex; align-items: center; gap: 9px; padding: 13px 20px; border-radius: 999px;
+      color: #fff; font-weight: 700; font-size: 0.9rem; background: var(--grad-btn);
+      box-shadow: 0 14px 38px -8px rgba(124, 58, 237, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+      transition: transform 0.2s ease, box-shadow 0.25s ease;
+    }
+    .chat-toggle:hover { transform: translateY(-2px) scale(1.03); box-shadow: 0 18px 44px -8px rgba(124, 58, 237, 0.85), inset 0 1px 0 rgba(255, 255, 255, 0.25); }
+    .chat-toggle svg { width: 19px; height: 19px; }
+
+    .chat-window {
+      width: min(392px, calc(100vw - 32px)); border-radius: 24px; overflow: hidden;
+      background: #0a0d1f; border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 40px 90px -20px rgba(0, 0, 0, 0.9), 0 0 60px -25px rgba(99, 102, 241, 0.6);
+      transform-origin: bottom right;
+      animation: chatIn 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    @keyframes chatIn { from { opacity: 0; transform: translateY(12px) scale(0.96); } to { opacity: 1; transform: none; } }
+    .chat-head {
+      position: relative; overflow: hidden; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 15px 16px; background: linear-gradient(120deg, #4f46e5, #7c3aed 55%, #9333ea);
+    }
+    .chat-head::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(220px 90px at 85% 0%, rgba(34, 211, 238, 0.35), transparent 70%); }
+    .chat-head-info { display: flex; align-items: center; gap: 11px; position: relative; z-index: 1; }
+    .chat-avatar { width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center; background: rgba(255, 255, 255, 0.16); border: 1px solid rgba(255, 255, 255, 0.25); }
+    .chat-avatar svg { width: 20px; height: 20px; }
+    .chat-head h4 { font-size: 0.93rem; font-weight: 800; line-height: 1.25; }
+    .chat-status { display: flex; align-items: center; gap: 6px; font-size: 0.7rem; color: rgba(224, 231, 255, 0.85); }
+    .chat-status::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--emerald); box-shadow: 0 0 8px var(--emerald); }
+    .chat-status.offline::before { background: #fbbf24; box-shadow: 0 0 8px #fbbf24; }
+    .icon-btn { width: 32px; height: 32px; border-radius: 10px; display: grid; place-items: center; color: rgba(255, 255, 255, 0.8); position: relative; z-index: 1; transition: background-color 0.2s ease, color 0.2s ease; }
+    .icon-btn:hover { background: rgba(255, 255, 255, 0.16); color: #fff; }
+    .icon-btn svg { width: 17px; height: 17px; }
+
+    .chat-messages {
+      height: min(360px, 50vh); overflow-y: auto; padding: 18px 16px; display: flex; flex-direction: column; gap: 12px;
+      background: radial-gradient(400px 200px at 50% 0%, rgba(99, 102, 241, 0.09), transparent 70%), #070a18;
+      overscroll-behavior: contain;
+    }
+    .msg { display: flex; max-width: 86%; }
+    .msg-bot { align-self: flex-start; }
+    .msg-user { align-self: flex-end; }
+    .bubble { padding: 11px 14px; font-size: 0.86rem; line-height: 1.6; border-radius: 18px; overflow-wrap: anywhere; }
+    .msg-bot .bubble { background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.08); color: #dbe2f5; border-bottom-left-radius: 6px; }
+    .msg-user .bubble { background: linear-gradient(135deg, #6366f1, #8b5cf6); color: #fff; border-bottom-right-radius: 6px; box-shadow: 0 8px 20px -8px rgba(99, 102, 241, 0.6); }
+    .bubble p { margin: 0 0 0.5em; }
+    .bubble p:last-child { margin-bottom: 0; }
+    .bubble ul { margin: 0.2em 0 0.5em; padding-left: 1.15em; }
+    .bubble li { margin-bottom: 0.2em; }
+    .bubble strong { color: #fff; }
+    .bubble code { background: rgba(255, 255, 255, 0.1); padding: 1px 5px; border-radius: 5px; font-size: 0.85em; }
+    .typing { display: inline-flex; align-items: center; gap: 5px; padding: 14px 16px; }
+    .typing span { width: 6px; height: 6px; border-radius: 50%; background: #818cf8; animation: typing 1.2s ease-in-out infinite; }
+    .typing span:nth-child(2) { animation-delay: 0.15s; }
+    .typing span:nth-child(3) { animation-delay: 0.3s; }
+    @keyframes typing { 0%, 60%, 100% { transform: translateY(0); opacity: 0.45; } 30% { transform: translateY(-5px); opacity: 1; } }
+
+    .chat-form { display: flex; gap: 8px; padding: 12px; background: #0a0d1f; border-top: 1px solid rgba(255, 255, 255, 0.07); }
+    .chat-form input {
+      flex: 1; min-width: 0; height: 42px; padding: 0 14px; border-radius: 12px;
+      background: rgba(4, 6, 16, 0.8); border: 1px solid rgba(255, 255, 255, 0.09); font-size: 0.86rem;
+    }
+    .chat-form input::placeholder { color: #5b6688; }
+    .chat-form input:focus { outline: none; border-color: var(--indigo-light); box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.18); }
+    .chat-send { flex: none; width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; color: #fff; background: var(--grad-btn); transition: filter 0.2s ease, transform 0.2s ease; }
+    .chat-send:hover { filter: brightness(1.12); transform: translateY(-1px); }
+    .chat-send svg { width: 17px; height: 17px; }
+
+    /* ---------- Modals ---------- */
+    .modal {
+      position: fixed; inset: 0; z-index: 80; display: none; align-items: center; justify-content: center; padding: 20px;
+      background: rgba(2, 3, 10, 0.78); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+    }
+    .modal.is-open { display: flex; }
+    .modal-card {
+      position: relative; width: 100%; max-width: 440px; padding: 30px; border-radius: 26px;
+      background: linear-gradient(180deg, #10142e, #0a0c1d); border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 50px 120px -30px rgba(0, 0, 0, 0.95), 0 0 80px -40px rgba(99, 102, 241, 0.6);
+      animation: modalIn 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    @keyframes modalIn { from { opacity: 0; transform: translateY(14px) scale(0.97); } to { opacity: 1; transform: none; } }
+    .modal-close { position: absolute; top: 16px; right: 16px; width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; color: var(--muted); transition: background-color 0.2s ease, color 0.2s ease; }
+    .modal-close:hover { background: rgba(255, 255, 255, 0.08); color: #fff; }
+    .modal-close svg { width: 18px; height: 18px; }
+    .modal-icon {
+      width: 52px; height: 52px; border-radius: 16px; display: grid; place-items: center; margin-bottom: 18px; color: #fff;
+      background: var(--grad-btn);
+      box-shadow: 0 12px 30px -8px rgba(124, 58, 237, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+    }
+    .modal-icon.amber { background: linear-gradient(135deg, #f59e0b, #f97316); box-shadow: 0 12px 30px -8px rgba(245, 158, 11, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.3); }
+    .modal-icon svg { width: 24px; height: 24px; }
+    .modal-card h3 { font-size: 1.35rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 8px; }
+    .modal-card > p { font-size: 0.88rem; color: var(--muted); line-height: 1.66; margin-bottom: 20px; }
+    .modal-card > p strong { color: #fff; }
+    .modal-note { margin-top: 14px; font-size: 0.78rem; color: var(--muted); text-align: center; }
+    .modal-note a { color: #a5b4fc; text-decoration: underline; text-underline-offset: 3px; }
+    #api-key-input { margin-bottom: 14px; }
+    .upgrade-card { text-align: center; max-width: 420px; }
+    .upgrade-card .modal-icon { margin-inline: auto; }
+    .upgrade-card .btn-ghost { margin-top: 10px; font-size: 0.82rem; padding: 12px 16px; }
+    .upgrade-card .btn-ghost svg { width: 15px; height: 15px; }
+
+    /* ---------- Toasts ---------- */
+    .toast-wrap {
+      position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%); z-index: 100; pointer-events: none;
+      display: flex; flex-direction: column; align-items: center; gap: 8px;
+      width: max-content; max-width: calc(100vw - 32px);
+    }
+    .toast {
+      display: inline-flex; align-items: center; gap: 9px; padding: 11px 18px; border-radius: 999px;
+      font-size: 0.84rem; font-weight: 600; color: #eef2ff;
+      background: rgba(13, 17, 38, 0.96); border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 20px 50px -12px rgba(0, 0, 0, 0.85);
+      animation: toastIn 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    .toast::before { content: ""; flex: none; width: 7px; height: 7px; border-radius: 50%; background: #818cf8; box-shadow: 0 0 10px #818cf8; }
+    .toast-success { border-color: rgba(52, 211, 153, 0.42); }
+    .toast-success::before { background: var(--emerald); box-shadow: 0 0 10px var(--emerald); }
+    .toast-error { border-color: rgba(251, 113, 133, 0.48); }
+    .toast-error::before { background: var(--rose); box-shadow: 0 0 10px var(--rose); }
+    .toast.out { animation: toastOut 0.25s ease forwards; }
+    @keyframes toastIn { from { opacity: 0; transform: translateY(12px) scale(0.96); } to { opacity: 1; transform: none; } }
+    @keyframes toastOut { to { opacity: 0; transform: translateY(8px) scale(0.97); } }
+
+    /* ---------- Scroll reveal ---------- */
+    .js .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1); transition-delay: var(--d, 0s); }
+    .js .reveal.in { opacity: 1; transform: none; }
+
+    /* ---------- Responsive ---------- */
+    @media (max-width: 980px) {
+      .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 880px) {
+      .nav-links { display: none; }
+      .steps { grid-template-columns: 1fr; padding: 22px 14px; }
+      .step { padding: 10px 14px; }
+      .step + .step { border-left: 0; border-top: 1px solid var(--border); padding-top: 20px; margin-top: 4px; }
+    }
+    @media (max-width: 760px) {
+      .section { padding: 76px 0; }
+      .section-head { margin-bottom: 44px; }
+      .price-grid { grid-template-columns: minmax(0, 1fr); max-width: 460px; }
+      .footer-grid { grid-template-columns: 1fr; gap: 36px; }
+    }
+    @media (max-width: 660px) {
+      .feature-grid { grid-template-columns: 1fr; }
+      .hero { padding: calc(var(--nav-h) + 52px) 0 76px; }
+      .generator-inner { padding: 20px; }
+      .gen-row { grid-template-columns: 1fr; }
+      .gen-btn { width: 100%; }
+      .ai-output { padding: 18px; }
+      .price-card { padding: 28px; }
+      .footer { padding-top: 52px; }
+    }
+    @media (max-width: 640px) {
+      :root { --nav-h: 64px; }
+      .container { padding-inline: 18px; }
+      .credit-chip { display: none; }
+      .chat-widget { right: 16px; bottom: 16px; }
+      .chat-messages { height: min(320px, 46vh); }
+      .chat-toggle { width: 52px; height: 52px; padding: 0; justify-content: center; }
+      .chat-toggle span { display: none; }
+      .chat-toggle svg { width: 21px; height: 21px; }
+      .toast-wrap { bottom: 20px; }
+    }
+    @media (max-width: 480px) {
+      .brand { font-size: 1.08rem; gap: 8px; }
+      .brand-mark { width: 34px; height: 34px; border-radius: 10px; }
+      .key-btn { padding: 9px; }
+      .key-btn span { display: none; }
+      .nav-actions { gap: 7px; }
+      .btn-nav { padding: 9px 12px; font-size: 0.78rem; }
+      .btn-nav svg { display: none; }
+      .modal-card { padding: 24px 20px; }
+      .hero-badge { gap: 4px 10px; }
+      .hero-badge-sep { display: none; }
+    }
+    @media (max-width: 380px) {
+      .price-card { padding: 24px 18px; }
+      .price-card .btn, .gen-btn { padding-inline: 12px; font-size: 0.9rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+      .js .reveal { opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="bg-scene" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+    <span class="orb orb-4"></span>
+  </div>
+
+  <!-- ===================== Navbar ===================== -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="BizPilot AI home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/></svg>
+        </span>
+        <span>BizPilot<span class="brand-ai">.ai</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="key-status-btn" class="key-btn" type="button" title="Connect your Gemini API key">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 2-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0 3 3L22 7l-3-3"/></svg>
+          <span id="key-btn-label">Set API Key</span>
+        </button>
+
+        <div class="credit-chip" title="Free blueprint credits remaining">
+          <span class="credit-dot" aria-hidden="true"></span>
+          <span id="credit-label">Credits:</span>
+          <strong id="credit-badge">3 Left</strong>
+        </div>
+
+        <button id="nav-upgrade-btn" class="btn btn-primary btn-nav" type="button">
+          Go Pro
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===================== Hero ===================== -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-inner">
+          <div class="hero-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Powered by Google Gemini</span>
+            <span class="hero-badge-sep" aria-hidden="true">•</span>
+            <span>No sign-up needed</span>
+          </div>
+
+          <h1>
+            Launch a Viral Business<br />
+            <span class="grad-text">In 30 Seconds</span> <span class="serif-accent">with AI</span>
+          </h1>
+
+          <p class="hero-sub">
+            Type any niche or skill below. Our AI engine generates a complete monetization plan, viral TikTok/Reels hooks, and an automated workflow — instantly.
+          </p>
+
+          <!-- Generator card -->
+          <div class="generator">
+            <div class="generator-inner">
+              <form id="generator-form" novalidate>
+                <div>
+                  <label class="field-label" for="niche-input">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
+                    Your niche, skill, or idea
+                  </label>
+                  <input id="niche-input" class="input input-lg" type="text" autocomplete="off" placeholder="e.g., AI Fitness Coaching, Custom Sneakers, Real Estate Leads..." />
+                </div>
+
+                <div class="gen-row">
+                  <div>
+                    <label class="field-label" for="goal-input">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                      Primary goal
+                    </label>
+                    <select id="goal-input" class="select select-lg">
+                      <option value="Make $1,000 in 7 days">Make $1,000 in 7 days</option>
+                      <option value="Go viral on TikTok &amp; Reels">Go viral on TikTok &amp; Reels</option>
+                      <option value="Build a recurring SaaS">Build a recurring SaaS</option>
+                      <option value="Automate a local agency">Automate a local agency</option>
+                    </select>
+                  </div>
+
+                  <button id="generate-btn" class="btn btn-primary btn-lg gen-btn" type="submit">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
+                    <span>Generate Blueprint</span>
+                  </button>
+                </div>
+              </form>
+
+              <!-- AI output -->
+              <div id="result-box" class="result" hidden>
+                <div class="result-head">
+                  <span id="result-status" class="result-status">Gemini Blueprint Ready</span>
+                  <button id="share-btn" class="share-btn" type="button">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                    Share &amp; Earn Free Credit
+                  </button>
+                </div>
+                <p id="demo-note" class="demo-note" hidden>
+                  <span>Sample blueprint from BizPilot's built-in demo engine.</span>
+                  <button type="button" data-open="key-modal">Connect a free Gemini API key</button>
+                  <span>for a fully custom AI-written blueprint.</span>
+                </p>
+                <div id="ai-content" class="ai-output" aria-live="polite"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="trust-row">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Free to start</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Works instantly, no setup</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> No credit card required</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Your key stays in your browser</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Features ===================== -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Everything you need</span>
+          <h2 class="section-title">From blank page to <span class="grad-text">paying customers</span></h2>
+          <p class="section-sub">One AI workspace that turns a raw idea into a brand, an offer, a content engine, and an automated backend.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card reveal" style="--tint:#818cf8; --d:0s">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
+            <h3>AI Business Blueprints</h3>
+            <p>Get a catchy brand name, a one-line pitch, and the fastest monetization model for your niche in seconds.</p>
+          </article>
+
+          <article class="feature-card reveal" style="--tint:#c084fc; --d:.08s">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg></div>
+            <h3>Viral Hook Engine</h3>
+            <p>Receive three ready-to-shoot TikTok and Reels hooks written to stop the scroll and pull views fast.</p>
+          </article>
+
+          <article class="feature-card reveal" style="--tint:#22d3ee; --d:.16s">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/></svg></div>
+            <h3>Automated AI Workflow</h3>
+            <p>A step-by-step operating map that shows exactly how to run your business with minimal effort.</p>
+          </article>
+
+          <article class="feature-card reveal" style="--tint:#34d399; --d:0s">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg></div>
+            <h3>24/7 AI Co-Pilot</h3>
+            <p>Ask the built-in assistant about pricing, getting your first 10 clients, or going viral — any time.</p>
+          </article>
+
+          <article class="feature-card reveal" style="--tint:#fbbf24; --d:.08s">
+            <span class="tag">Pro</span>
+            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg></div>
+            <h3>30-Day Content Calendar</h3>
+            <p>Export a full month of viral content ideas, formatted and ready for your posting schedule.</p>
+          </article>
+
+          <article class="feature-card reveal" style="--tint:#fb7185; --d:.16s">
+            <span class="tag">Pro</span>
+            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></div>
+            <h3>White-Label Proposals</h3>
+            <p>Generate client-ready proposals you can brand as your own and close deals faster.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== How it works ===================== -->
+    <section id="how-it-works" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">How it works</span>
+          <h2 class="section-title">Three steps to your <span class="grad-text">first $1,000</span></h2>
+          <p class="section-sub">No business plan, no team, no code — just an idea and 30 seconds.</p>
+        </div>
+
+        <div class="steps reveal">
+          <div class="step">
+            <span class="step-num">01</span>
+            <div>
+              <h4>Describe your idea</h4>
+              <p>Type any niche, skill, or product concept — no business plan or experience required.</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="step-num">02</span>
+            <div>
+              <h4>Let AI build your blueprint</h4>
+              <p>Get a monetization model, three viral hooks, and an automation workflow in about 30 seconds.</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="step-num">03</span>
+            <div>
+              <h4>Execute and scale</h4>
+              <p>Follow the plan, post the hooks, and upgrade to Pro when you're ready to go unlimited.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Pricing ===================== -->
+    <section id="pricing" class="section pricing">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Pricing</span>
+          <h2 class="section-title">Scale without <span class="grad-text">limits</span></h2>
+          <p class="section-sub">Start free. Upgrade when you're ready to automate your entire revenue engine.</p>
+        </div>
+
+        <div class="price-grid">
+          <article class="price-card reveal">
+            <h3>Starter</h3>
+            <p class="price-desc">Test ideas and generate viral hooks.</p>
+            <div class="price-amount"><span class="num">$0</span><span class="per">/ forever</span></div>
+            <ul class="price-features">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Unlimited demo blueprints — no setup</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Built-in assistant chat, always free</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>3 free Gemini AI credits when you connect a key</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>+1 bonus credit each day you share</span></li>
+            </ul>
+            <button class="btn btn-ghost btn-lg btn-block" type="button" data-focus-generator>Use Free Credits</button>
+          </article>
+
+          <article class="price-card pro reveal" style="--d:.1s">
+            <span class="popular-badge">Coming Soon</span>
+            <h3>BizPilot Pro Unlimited</h3>
+            <p class="price-desc">For creators &amp; founders ready to cash in.</p>
+            <p class="price-note">Planned pricing — not on sale yet.</p>
+            <div class="price-amount"><span class="num">$29</span><span class="per">/ month</span></div>
+            <ul class="price-features">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Unlimited</strong> Gemini business blueprints</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><strong>24/7 priority</strong> AI co-pilot bot</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>30-day viral content calendar export</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>White-label client proposal generator</span></li>
+            </ul>
+            <button class="btn btn-primary btn-lg btn-block" type="button" data-open="upgrade-modal">
+              See What's Coming
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2 class="section-title">Questions, <span class="grad-text">answered</span></h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item reveal">
+            <summary>
+              <span>Do I need my own Gemini API key?</span>
+              <span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg></span>
+            </summary>
+            <div class="faq-body">
+              <p>No. BizPilot works immediately in Demo mode: the generator and the assistant run a built-in engine right in your browser, no key or sign-up needed. To get fully custom, AI-written blueprints and chat replies, connect your own free key from Google AI Studio — click “Set API Key” at the top of the page. It takes about a minute.</p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>
+              <span>Where is my API key stored?</span>
+              <span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg></span>
+            </summary>
+            <div class="faq-body">
+              <p>Only in your browser's local storage. When you generate a blueprint or chat with the bot, the key is sent directly to Google's Gemini API — never to a BizPilot server. When you save it, BizPilot checks the key with Google first so an invalid key is never stored.</p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>
+              <span>How do the free credits work?</span>
+              <span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg></span>
+            </summary>
+            <div class="faq-body">
+              <p>Every visitor starts with 3 free AI credits when a Gemini key is connected. Sharing your blueprint adds +1 bonus credit, once per day. Demo blueprints and bot chats never use credits, and there is no limit on them.</p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>
+              <span>What can I generate?</span>
+              <span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg></span>
+            </summary>
+            <div class="faq-body">
+              <p>Any niche, skill, or product idea — from AI fitness coaching to custom sneakers to real-estate leads. Each blueprint includes a brand name and pitch, the fastest monetization model, three viral TikTok/Reels hooks, and an automated AI workflow.</p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>
+              <span>What do I get with BizPilot Pro?</span>
+              <span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg></span>
+            </summary>
+            <div class="faq-body">
+              <p>BizPilot Pro is coming soon — planned to include unlimited Gemini blueprints, a 24/7 priority AI co-pilot bot, a 30-day viral content calendar export, and a white-label client proposal generator. It isn't on sale yet, and the free tools on this page work today.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== Footer ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#top" class="brand" aria-label="BizPilot AI home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/></svg>
+            </span>
+            <span>BizPilot<span class="brand-ai">.ai</span></span>
+          </a>
+          <p>The AI launchpad that turns any idea into a viral, cash-flowing business — powered by Google Gemini.</p>
+        </div>
+
+        <div class="footer-col">
+          <h5>Product</h5>
+          <a href="#features">Features</a>
+          <a href="#how-it-works">How it works</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+        </div>
+
+        <div class="footer-col">
+          <h5>Get started</h5>
+          <button class="footer-link" type="button" data-open="key-modal">Set API key</button>
+          <button class="footer-link" type="button" data-open="upgrade-modal">Go Pro</button>
+          <a href="https://aistudio.google.com/app/apikey" target="_blank" rel="noopener noreferrer">Get a Gemini API key ↗</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> BizPilot AI. All rights reserved.</span>
+        <span>Works in your browser · Connect your own Gemini key for full AI</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== Chat widget ===================== -->
+  <div class="chat-widget">
+    <section id="chat-window" class="chat-window" aria-label="BizPilot AI chat" hidden>
+      <div class="chat-head">
+        <div class="chat-head-info">
+          <span class="chat-avatar" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg>
+          </span>
+          <div>
+            <h4>BizPilot AI Bot</h4>
+            <span id="chat-status" class="chat-status">Online · Powered by Gemini</span>
+          </div>
+        </div>
+        <button id="chat-close" class="icon-btn" type="button" aria-label="Close chat">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+
+      <div id="chat-messages" class="chat-messages" aria-live="polite">
+        <div class="msg msg-bot">
+          <div class="bubble">Hey! 👋 I'm your BizPilot AI assistant. Ask me how to price your offer, get your first 10 clients, or go viral today!</div>
+        </div>
+      </div>
+
+      <form id="chat-form" class="chat-form">
+        <input id="chat-input" type="text" autocomplete="off" placeholder="Ask BizPilot AI..." aria-label="Message BizPilot AI" />
+        <button class="chat-send" type="submit" aria-label="Send message">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+        </button>
+      </form>
+    </section>
+
+    <button id="chat-toggle" class="chat-toggle" type="button" aria-label="Open AI chat" aria-expanded="false" aria-controls="chat-window">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+      <span>Ask AI Bot</span>
+    </button>
+  </div>
+
+  <!-- ===================== API key modal ===================== -->
+  <div id="key-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="key-modal-title" aria-hidden="true">
+    <div class="modal-card">
+      <button class="modal-close" type="button" data-close="key-modal" aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+      <div class="modal-icon amber">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 2-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0 3 3L22 7l-3-3"/></svg>
+      </div>
+      <h3 id="key-modal-title">Connect your Gemini API key</h3>
+      <p><strong>Optional:</strong> BizPilot works without a key in Demo mode. Add your own free Gemini key for fully custom AI blueprints and chat. It is saved only in this browser's local storage and verified with Google before saving.</p>
+      <label class="sr-only" for="api-key-input">Gemini API key</label>
+      <input id="api-key-input" class="input" type="password" placeholder="Paste your Gemini API key here" autocomplete="off" spellcheck="false" />
+      <button id="save-key-btn" class="btn btn-primary btn-block" type="button">Save &amp; Activate AI</button>
+      <p class="modal-note">Need a key? <a href="https://aistudio.google.com/app/apikey" target="_blank" rel="noopener noreferrer">Get one free from Google AI Studio →</a></p>
+    </div>
+  </div>
+
+  <!-- ===================== Upgrade modal ===================== -->
+  <div id="upgrade-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="upgrade-modal-title" aria-hidden="true">
+    <div class="modal-card upgrade-card">
+      <button class="modal-close" type="button" data-close="upgrade-modal" aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+      <div class="modal-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.7 10.3a2.41 2.41 0 0 0 0 3.41l7.59 7.59a2.41 2.41 0 0 0 3.41 0l7.59-7.59a2.41 2.41 0 0 0 0-3.41l-7.59-7.59a2.41 2.41 0 0 0-3.41 0Z"/></svg>
+      </div>
+      <h3 id="upgrade-modal-title">BizPilot Pro is coming soon</h3>
+      <p>Unlimited blueprints, a 30-day viral content calendar, and white-label client proposals are on the way. <strong>Pro isn't on sale yet</strong> — no payment is being taken, and everything on this page works free right now.</p>
+      <button type="button" class="btn btn-primary btn-lg btn-block" data-open="key-modal" data-close="upgrade-modal">
+        Connect a Free Gemini Key
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 2-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0 3 3L22 7l-3-3"/></svg>
+      </button>
+      <button id="modal-share-btn" class="btn btn-ghost btn-block" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+        Or share BizPilot for +1 free credit
+      </button>
+    </div>
+  </div>
+
+  <div id="toast-wrap" class="toast-wrap" aria-live="polite"></div>
+
+  <script>
+    (() => {
+      'use strict';
+
+      // Google retires Gemini model IDs over time (gemini-2.5-flash now returns 404 for new keys),
+      // so we call the auto-updating "latest" alias and fall through to pinned models if needed.
+      const GEMINI_MODELS = ['gemini-flash-lite-latest', 'gemini-3.5-flash-lite', 'gemini-3.6-flash'];
+      let geminiModelIndex = 0;
+      const modelUrl = (name, suffix = '') => `https://generativelanguage.googleapis.com/v1beta/models/${name}${suffix}`;
+      // Optional shared AI: deploy worker.js (in this folder) and paste its URL here, e.g.
+      // 'https://bizpilot-ai.your-name.workers.dev'. Every visitor then gets real Gemini AI
+      // without a key. Leave '' and visitors use the built-in Demo mode or their own key.
+      const AI_PROXY_URL = '';
+      const STORAGE_KEYS = { credits: 'bizpilot_credits', apiKey: 'gemini_api_key', lastShare: 'bizpilot_last_share' };
+      const FREE_CREDITS = 3;
+      const SHARE_BONUS = 1;
+
+      const $ = (id) => document.getElementById(id);
+
+      const store = {
+        get(key) { try { return window.localStorage.getItem(key); } catch { return null; } },
+        set(key, value) { try { window.localStorage.setItem(key, value); } catch { /* storage unavailable */ } }
+      };
+
+      let apiKey = (store.get(STORAGE_KEYS.apiKey) || '').trim();
+      let credits = parseInt(store.get(STORAGE_KEYS.credits) ?? String(FREE_CREDITS), 10);
+      if (!Number.isFinite(credits)) credits = FREE_CREDITS;
+      credits = Math.max(0, credits);
+
+      /* ---------- Text safety ---------- */
+
+      const ESCAPE_MAP = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+      const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (ch) => ESCAPE_MAP[ch]);
+
+      function inlineMd(text) {
+        return text
+          .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+          .replace(/__(.+?)__/g, '<strong>$1</strong>')
+          .replace(/(^|[^*])\*(?!\s)([^*]+?)\*(?!\*)/g, '$1<em>$2</em>')
+          .replace(/`([^`]+?)`/g, '<code>$1</code>');
+      }
+
+      function formatBotText(raw) {
+        const lines = escapeHtml(String(raw).trim()).split(/\r?\n/).map((line) => line.trim()).filter(Boolean);
+        const parts = lines.map((line) => {
+          const heading = line.match(/^#{1,6}\s+(.*)$/);
+          if (heading) return `<p><strong>${inlineMd(heading[1])}</strong></p>`;
+          const bullet = line.match(/^(?:[-*•]|\d+[.)])\s+(.*)$/);
+          if (bullet) return `<li>${inlineMd(bullet[1])}</li>`;
+          return `<p>${inlineMd(line)}</p>`;
+        });
+        return parts.join('').replace(/(?:<li>.*?<\/li>)+/g, (match) => `<ul>${match}</ul>`);
+      }
+
+      const DROPPED_TAGS = new Set(['SCRIPT', 'STYLE', 'IFRAME', 'OBJECT', 'EMBED', 'SVG', 'MATH', 'LINK', 'META', 'FORM', 'INPUT', 'BUTTON', 'TEXTAREA', 'SELECT', 'TEMPLATE', 'NOSCRIPT', 'TITLE', 'BASE', 'AUDIO', 'VIDEO', 'SOURCE', 'CANVAS']);
+      const ALLOWED_TAGS = new Set(['H3', 'H4', 'H5', 'P', 'UL', 'OL', 'LI', 'STRONG', 'EM', 'B', 'I', 'BR', 'CODE', 'BLOCKQUOTE', 'HR', 'SPAN', 'DIV']);
+
+      // Rebuilds the model's HTML from scratch with allowlisted tags and zero attributes,
+      // so injected scripts, event handlers, or links can never reach the page.
+      function sanitizeHtml(dirty) {
+        const template = document.createElement('template');
+        template.innerHTML = String(dirty);
+        const fragment = document.createDocumentFragment();
+        const copy = (source, target) => {
+          for (const node of source.childNodes) {
+            if (node.nodeType === Node.TEXT_NODE) {
+              target.appendChild(document.createTextNode(node.nodeValue));
+            } else if (node.nodeType === Node.ELEMENT_NODE) {
+              const tag = node.tagName.toUpperCase();
+              if (DROPPED_TAGS.has(tag)) continue;
+              if (ALLOWED_TAGS.has(tag)) {
+                const el = document.createElement(tag.toLowerCase());
+                copy(node, el);
+                target.appendChild(el);
+              } else {
+                copy(node, target);
+              }
+            }
+          }
+        };
+        copy(template.content, fragment);
+        return fragment;
+      }
+
+      /* ---------- UI helpers ---------- */
+
+      function toast(message, type = 'info') {
+        const wrap = $('toast-wrap');
+        const el = document.createElement('div');
+        el.className = `toast toast-${type}`;
+        el.setAttribute('role', type === 'error' ? 'alert' : 'status');
+        el.textContent = message;
+        wrap.appendChild(el);
+        window.setTimeout(() => {
+          el.classList.add('out');
+          window.setTimeout(() => el.remove(), 260);
+        }, 3400);
+      }
+
+      function getMode() {
+        if (AI_PROXY_URL) return 'proxy';
+        return apiKey ? 'key' : 'demo';
+      }
+
+      function updateUI() {
+        const mode = getMode();
+        const live = mode !== 'demo';
+        const badge = $('credit-badge');
+        if (mode === 'demo') {
+          $('credit-label').textContent = 'Mode:';
+          badge.textContent = 'Demo';
+        } else {
+          $('credit-label').textContent = 'Credits:';
+          badge.textContent = `${credits} Left`;
+        }
+        badge.classList.toggle('is-low', live && credits === 0);
+        badge.closest('.credit-chip').classList.toggle('is-demo', mode === 'demo');
+
+        $('key-status-btn').classList.toggle('is-connected', live);
+        $('key-btn-label').textContent = live ? 'AI Connected' : 'Set API Key';
+        $('chat-status').classList.toggle('offline', !live);
+        $('chat-status').textContent = live ? 'Online · Powered by Gemini' : 'Demo mode · Built-in assistant';
+        $('chat-input').placeholder = live ? 'Ask BizPilot AI...' : 'Ask BizPilot AI (demo mode)...';
+      }
+
+      function openModal(id) {
+        const modal = $(id);
+        if (!modal) return;
+        modal.classList.add('is-open');
+        modal.setAttribute('aria-hidden', 'false');
+        document.body.classList.add('no-scroll');
+        if (id === 'key-modal') {
+          const input = $('api-key-input');
+          input.value = apiKey;
+          window.setTimeout(() => { input.focus(); input.select(); }, 80);
+        }
+      }
+
+      function closeModal(id) {
+        const modal = $(id);
+        if (!modal) return;
+        modal.classList.remove('is-open');
+        modal.setAttribute('aria-hidden', 'true');
+        if (!document.querySelector('.modal.is-open')) document.body.classList.remove('no-scroll');
+      }
+
+      /* ---------- Gemini API ---------- */
+
+      async function saveApiKey() {
+        const input = $('api-key-input');
+        const btn = $('save-key-btn');
+        if (btn.disabled) return;
+        const value = input.value.trim();
+        if (!value) { toast('Please paste your Gemini API key first.', 'error'); input.focus(); return; }
+        if (/\s/.test(value)) { toast('API keys cannot contain spaces.', 'error'); input.focus(); return; }
+
+        const originalLabel = btn.textContent;
+        btn.disabled = true;
+        input.disabled = true;
+        btn.textContent = 'Checking key with Google…';
+        try {
+          const check = await findWorkingModel(value);
+          if (!check.ok) throw new Error(check.message);
+          apiKey = value;
+          store.set(STORAGE_KEYS.apiKey, apiKey);
+          updateUI();
+          closeModal('key-modal');
+          toast('Gemini API key verified — AI is connected.', 'success');
+        } catch (err) {
+          const reason = err instanceof TypeError ? 'Could not reach Google. Check your internet connection and try again.' : shortReason(err.message);
+          toast(`Key not accepted: ${reason} Demo mode still works without a key.`, 'error');
+          input.focus();
+          input.select();
+        } finally {
+          btn.disabled = false;
+          input.disabled = false;
+          btn.textContent = originalLabel;
+        }
+      }
+
+      function forgetApiKey() {
+        apiKey = '';
+        store.set(STORAGE_KEYS.apiKey, '');
+        updateUI();
+      }
+
+      function isInvalidKeyError(data, message) {
+        if (/API key not valid|API key expired|API_KEY_INVALID|API key missing/i.test(message || '')) return true;
+        const details = data?.error?.details;
+        return Array.isArray(details) && details.some((entry) => entry?.reason === 'API_KEY_INVALID');
+      }
+
+      function shortReason(message) {
+        const text = String(message || 'unknown error').replace(/\s+/g, ' ').trim();
+        return text.length > 150 ? `${text.slice(0, 147)}…` : text;
+      }
+
+      function aiUnavailableReason(err) {
+        const msg = String(err?.message || '');
+        if (/quota|rate limit|RESOURCE_EXHAUSTED|too many requests|429/i.test(msg)) return 'your Gemini key has reached its limit for now';
+        if (/location is not supported|not available in your country|region/i.test(msg)) return 'Gemini is not available for this key in your region';
+        if (/Could not reach|Failed to fetch|NetworkError|Load failed/i.test(msg)) return 'could not reach Google — check your internet connection';
+        if (/API key/i.test(msg)) return 'your Gemini key is no longer valid';
+        return shortReason(msg);
+      }
+
+      // Asks Google whether the key is accepted. Falls through the model list only when a model
+      // has been retired (404); any other non-OK status means the key itself was rejected.
+      async function findWorkingModel(key) {
+        for (const model of GEMINI_MODELS) {
+          let response;
+          try {
+            response = await fetch(modelUrl(model), { headers: { 'x-goog-api-key': key } });
+          } catch {
+            throw new TypeError('network');
+          }
+          if (response.ok) return { ok: true };
+          if (response.status === 404) continue;
+          let message = `Request failed with status ${response.status}`;
+          try { const data = await response.json(); message = data?.error?.message || message; } catch { /* non-JSON body */ }
+          return { ok: false, status: response.status, message };
+        }
+        return { ok: true };
+      }
+
+      // Checks a key saved by an older session before the user does anything, so an unusable
+      // key never causes an error on the first click — it just switches to Demo mode.
+      async function verifySavedKey() {
+        if (getMode() !== 'key' || !apiKey) return;
+        let check;
+        try {
+          check = await findWorkingModel(apiKey);
+        } catch { return; }
+        if (!check.ok && [400, 401, 403].includes(check.status)) {
+          forgetApiKey();
+          toast('Your saved Gemini key is no longer accepted — Demo mode is ready with no setup needed.', 'info');
+        }
+      }
+
+      async function callGemini(promptText) {
+        if (!apiKey) {
+          openModal('key-modal');
+          throw new Error('API key required');
+        }
+
+        let lastErr = null;
+        for (let attempt = 0; attempt < GEMINI_MODELS.length; attempt += 1) {
+          const index = (geminiModelIndex + attempt) % GEMINI_MODELS.length;
+          const model = GEMINI_MODELS[index];
+          let response;
+          try {
+            response = await fetch(modelUrl(model, ':generateContent'), {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json', 'x-goog-api-key': apiKey },
+              body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: promptText }] }] })
+            });
+          } catch {
+            throw new Error('Could not reach Google. Check your internet connection and try again.');
+          }
+
+          let data = null;
+          try { data = await response.json(); } catch { data = null; }
+
+          if (!response.ok) {
+            const message = data?.error?.message || `Request failed with status ${response.status}`;
+            const err = new Error(message);
+            if (isInvalidKeyError(data, message) || response.status === 401 || response.status === 403) {
+              err.code = 'INVALID_KEY';
+              throw err;
+            }
+            // Retired model ID or a model that is overloaded right now: move on to the next model.
+            const retired = response.status === 404 || /no longer available|NOT_FOUND/i.test(message);
+            const overloaded = response.status >= 500 || /high demand|overloaded|temporarily unavailable|UNAVAILABLE/i.test(message);
+            if (retired || overloaded) {
+              lastErr = err;
+              continue;
+            }
+            throw err;
+          }
+
+          const parts = data?.candidates?.[0]?.content?.parts ?? [];
+          const text = parts.map((part) => part.text ?? '').join('').trim();
+          if (!text) {
+            const reason = data?.promptFeedback?.blockReason ?? data?.candidates?.[0]?.finishReason;
+            throw new Error(reason ? `No answer returned (${reason}). Try rewording your idea.` : 'The model returned an empty response. Please try again.');
+          }
+          geminiModelIndex = index;
+          return text;
+        }
+        throw lastErr || new Error('No Gemini model is available for this key right now.');
+      }
+
+      async function callProxy(promptText) {
+        let response;
+        try {
+          response = await fetch(AI_PROXY_URL, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ prompt: promptText })
+          });
+        } catch {
+          throw new Error('Could not reach the AI server. Check your internet connection and try again.');
+        }
+        let data = null;
+        try { data = await response.json(); } catch { data = null; }
+        if (!response.ok) {
+          throw new Error(data?.error?.message || data?.error || `Request failed with status ${response.status}`);
+        }
+        const text = String(data?.text ?? '').trim();
+        if (!text) throw new Error('The AI returned an empty response. Please try again.');
+        return text;
+      }
+
+      function callAI(promptText) {
+        return getMode() === 'proxy' ? callProxy(promptText) : callGemini(promptText);
+      }
+
+      /* ---------- Built-in demo engine (works without any API key) ---------- */
+
+      const wait = (ms) => new Promise((resolve) => window.setTimeout(resolve, ms));
+
+      const DEMO_STOPWORDS = new Set(['a', 'an', 'the', 'and', 'or', 'for', 'of', 'to', 'in', 'on', 'with', 'my', 'your', 'our', 'that', 'this', 'it', 'is', 'are', 'be', 'i', 'we', 'you', 'me', 'at', 'by', 'from', 'as', 'into', 'about', 'how', 'best', 'top', 'new', 'ai', 'app', 'apps']);
+      const BRAND_SUFFIXES = ['Studio', 'Lab', 'Collective', 'Works', 'HQ', 'Society', 'House', 'Club', 'Supply', 'Co.'];
+      const BRAND_PREFIXES = ['Prime', 'Bright', 'Bold', 'Daily', 'Peak', 'Hello', 'Go', 'True', 'Fresh', 'Rapid'];
+
+      const DEMO_GOALS = {
+        'Make $1,000 in 7 days': {
+          model: 'A productized starter offer: one clear outcome, one flat price, sold before you build anything.',
+          steps: [
+            'Package one result in {niche} as a <strong>$50 starter offer</strong> (a 45-minute session, a done-for-you sample, or a 3-day sprint).',
+            'Day 1–2: put a 3-field order form online (Google Forms) and a payment link (Stripe Payment Links or PayPal).',
+            'Day 3–5: send 15 personal messages a day to people who already know you, and post one proof-of-work video daily.',
+            'Day 6–7: follow up every reply that didn\'t buy, deliver fast, and ask for a testimonial the same day.'
+          ],
+          math: '<strong>20 sales × $50 = $1,000.</strong> If $50 feels too high, add a small bonus instead of lowering the price.'
+        },
+        'Go viral on TikTok & Reels': {
+          model: 'A content-first funnel: short-form views → free checklist → paid starter offer.',
+          steps: [
+            'Post <strong>2–3 short videos a day</strong> using the three hooks below; keep every video under 25 seconds.',
+            'Give each video one call to action: “Comment PLAN and I\'ll send the free checklist.”',
+            'Reply to comments with a video (it doubles as your next post) and pin your best performing one.',
+            'DM everyone who comments: send the checklist, then offer a <strong>$29–$49 starter package</strong> for {niche} in the same chat.'
+          ],
+          math: '<strong>1 in 1,000 viewers buys a $39 offer = about $39 per 1,000 views.</strong> 25,000 views ≈ $1,000.'
+        },
+        'Build a recurring SaaS': {
+          model: 'A membership or micro-SaaS: a monthly subscription that solves one repeated problem.',
+          steps: [
+            'Pick the one task in {niche} people repeat every week and hate doing.',
+            'Sell it as a <strong>$29/month membership</strong> (community + templates + weekly help) before writing any code.',
+            'Launch with a founding-member price of $19/month for the first 20 people.',
+            'Run it on a no-code stack (Notion or Airtable + a payment link) and automate onboarding with a welcome email sequence.'
+          ],
+          math: '<strong>35 members × $29/month = $1,015/month recurring.</strong> 20 founding members at $19 cover your first $380.'
+        },
+        'Automate a local agency': {
+          model: 'A productized local service: one repeatable package sold to local businesses for a monthly retainer.',
+          steps: [
+            'Pick one local business type (cafés, gyms, salons, realtors) and one outcome in {niche} you can deliver in a week.',
+            'Build one sample for a real-looking example (a mock post, listing or report) so prospects can see the result.',
+            'Offer a <strong>$500/month retainer</strong> for your first 3 clients — 90-day minimum, cancel anytime after.',
+            'Automate delivery with templates, a scheduling tool (Buffer or Meta Business Suite) and a one-page weekly report.'
+          ],
+          math: '<strong>2 clients × $500/month = $1,000/month.</strong> Onboard both in week one with the same template.'
+        }
+      };
+
+      function hashText(text) {
+        let hash = 0;
+        for (let i = 0; i < text.length; i += 1) hash = (hash * 31 + text.charCodeAt(i)) >>> 0;
+        return hash;
+      }
+
+      function titleCase(value) {
+        return String(value).replace(/\b[a-z]/g, (ch) => ch.toUpperCase());
+      }
+
+      function nicheKeywords(niche) {
+        return niche.toLowerCase().replace(/[^a-z0-9\s-]/g, ' ').split(/\s+/)
+          .filter((word) => word.length > 1 && !DEMO_STOPWORDS.has(word));
+      }
+
+      function buildDemoBlueprint(rawNiche, goal) {
+        const niche = String(rawNiche).replace(/\s+/g, ' ').trim().slice(0, 80);
+        const safe = escapeHtml(niche);
+        const words = nicheKeywords(niche);
+        const lead = titleCase(words[0] || 'Bright');
+        const second = words[1] && words[1] !== words[0] ? titleCase(words[1]) : '';
+        const seed = hashText(niche.toLowerCase());
+        const suffix = (offset) => BRAND_SUFFIXES[(seed + offset) % BRAND_SUFFIXES.length];
+        const prefix = BRAND_PREFIXES[(seed >>> 3) % BRAND_PREFIXES.length];
+        const stem = `${lead}${second}`;
+        const names = [
+          `${stem} ${suffix(0)}`,
+          `${prefix} ${stem} ${suffix(7)}`,
+          `${stem} ${suffix(4)}`
+        ];
+        const brand = names[0];
+
+        const plan = DEMO_GOALS[goal] || DEMO_GOALS['Make $1,000 in 7 days'];
+        const sub = (text) => text.replace(/\{niche\}/g, safe);
+
+        const hooks = [
+          `“I turned ${safe} into a paid offer in one weekend — here's the exact 3-step system.”`,
+          `“Stop trying to figure out ${safe} alone. Do this first instead.”`,
+          `“POV: you tried ${safe} for 7 days and tracked what actually made money.”`
+        ];
+
+        return [
+          '<h4>1. Catchy Brand Name &amp; One-Liner Pitch</h4>',
+          `<p><strong>Brand ideas:</strong> ${names.map((name) => escapeHtml(name)).join(' · ')}. Pick the one that is easiest to say out loud and to spell.</p>`,
+          `<p><strong>Pitch:</strong> “${escapeHtml(brand)} makes ${safe} simple — clear results, done-for-you options, and zero guesswork.”</p>`,
+          `<h4>2. Fastest Monetization Model — ${escapeHtml(goal)}</h4>`,
+          `<p><strong>Model:</strong> ${sub(plan.model)}</p>`,
+          `<ul>${plan.steps.map((step) => `<li>${sub(step)}</li>`).join('')}</ul>`,
+          `<p><strong>Simple math:</strong> ${sub(plan.math)}</p>`,
+          '<h4>3. 3 Viral TikTok/Reels Hooks</h4>',
+          `<ul>${hooks.map((hook) => `<li>${hook}</li>`).join('')}</ul>`,
+          '<p><strong>Filming tip:</strong> say the hook in the first 3 seconds, put the key line on screen as text, and keep every video under 25 seconds.</p>',
+          '<h4>4. Automated AI Workflow</h4>',
+          '<ol>',
+          '<li><strong>Capture:</strong> one Google Form or DM keyword for orders and questions — link it in your bio.</li>',
+          '<li><strong>Create:</strong> use Gemini or ChatGPT to draft offers, captions and replies, then finish visuals in Canva or CapCut.</li>',
+          '<li><strong>Convert:</strong> put a Stripe or PayPal payment link in every conversation and save 3 follow-up templates.</li>',
+          '<li><strong>Deliver &amp; collect proof:</strong> work from one reusable checklist, then ask for a review or referral the same day.</li>',
+          '</ol>',
+          '<p><strong>Time budget:</strong> about 60–90 focused minutes a day is enough to run this in week one.</p>'
+        ].join('');
+      }
+
+      function buildDemoReply(rawText) {
+        const text = String(rawText).toLowerCase().replace(/\s+/g, ' ').trim();
+        const has = (...words) => words.some((word) => new RegExp(`(^|[^a-z])${word}([^a-z]|$)`).test(text));
+
+        if ((/^(hi|hey|hello|yo|hiya|sup|good (morning|afternoon|evening))\b/.test(text) && text.length <= 24) || has('what can you do', 'who are you', 'how does this work')) {
+          return [
+            `Hey! I'm the built-in BizPilot assistant — I answer instantly even without an API key.`,
+            '',
+            'Ask me about:',
+            '- **Pricing** your offer',
+            '- Getting your **first clients**',
+            '- **Viral hooks** for TikTok or Reels',
+            '- **Automating** your workflow',
+            '- Turning an **idea** into a paid offer',
+            '',
+            'For fully custom AI answers, connect a free Gemini key via “Set API Key” at the top.'
+          ].join('\n');
+        }
+
+        if (has('api key', 'apikey', 'gemini', 'api', 'demo mode', 'demo', 'full ai', 'real ai')) {
+          return [
+            '**Demo mode vs. full AI:**',
+            `Right now I'm answering from BizPilot's built-in assistant — no key needed, no limits.`,
+            'For fully custom, AI-written answers: click **Set API Key** (top right), get a free key at aistudio.google.com/app/apikey, and paste it in. The key is checked with Google before saving and stays in your browser only.'
+          ].join('\n');
+        }
+
+        if (has('pro', 'upgrade', 'waitlist', 'unlimited')) {
+          return [
+            '**BizPilot Pro is coming soon.**',
+            'Planned: unlimited AI blueprints, a 30-day content calendar, and white-label proposals. It is not on sale yet and no payment is taken.',
+            'Everything here works free today — connect a free Gemini key for full AI, or share a blueprint for +1 credit (once per day).'
+          ].join('\n');
+        }
+
+        if (has('price', 'pricing', 'charge', 'rate', 'cost', 'how much', 'worth', 'fee', 'fees', 'expensive')) {
+          return [
+            '**How to price your offer (fast method):**',
+            '1. Estimate the result you deliver — if a client gains $500 from it, they will happily pay $50–$100.',
+            '2. Launch with one **$49–$99 starter package** and deliver it manually for your first 5 buyers.',
+            '3. After 3 testimonials, raise the price ~30% and add a premium option at 3× the price.',
+            '4. Offer a payment plan before you ever offer a discount.'
+          ].join('\n');
+        }
+
+        if (has('idea', 'ideas', 'niche', 'business', 'startup', 'start', 'sell', 'product', 'side hustle', 'hustle', 'money', 'income', 'profitable')) {
+          return [
+            '**Turn the idea into an offer in 3 steps:**',
+            '1. Pick one person you understand: “busy nurses”, “local cafés”, “new realtors”.',
+            '2. Name one painful, repeated problem they would pay to make go away today.',
+            '3. Pre-sell it: message 10 of those people with a specific outcome and price. 2–3 “yes” replies = go; silence = sharpen the offer.',
+            'Then type your niche into the generator above for a full blueprint.'
+          ].join('\n');
+        }
+
+        if (has('client', 'clients', 'customer', 'customers', 'sale', 'sales', 'buyer', 'buyers', 'lead', 'leads', 'outreach', 'dm', 'dms', 'selling', 'first customer')) {
+          return [
+            '**Your first 5 clients in 7 days:**',
+            '1. Write a one-line offer: “I help [who] get [result] for $[price].”',
+            '2. List 30 people who already know you — message 10 a day, personally, no copy-paste spam.',
+            '3. Post one piece of proof-of-work or a result every day, with your offer in the caption.',
+            '4. Offer a small paid pilot instead of free work, then ask every happy buyer for a referral.'
+          ].join('\n');
+        }
+
+        if (has('viral', 'tiktok', 'reel', 'reels', 'instagram', 'youtube', 'shorts', 'views', 'content', 'post', 'posting', 'followers', 'video', 'videos', 'hook', 'hooks')) {
+          return [
+            '**A short-form formula that works:**',
+            '1. **Hook (0–3s):** call out the viewer — “If you\'re trying to [result], stop scrolling.”',
+            '2. **Value (3–20s):** 3 fast steps, one idea per sentence, captions on.',
+            '3. **CTA:** one action only — “Comment PLAN and I\'ll send the checklist.”',
+            'Post 2–3 times a day, reply to comments with videos, and double down on whichever hook keeps the most 3-second views.'
+          ].join('\n');
+        }
+
+        if (has('automate', 'automation', 'automated', 'workflow', 'tool', 'tools', 'app', 'apps', 'system', 'stack', 'chatgpt')) {
+          return [
+            '**A lean automated workflow:**',
+            '1. **Capture:** a Google Form or DM keyword for orders and questions.',
+            '2. **Create:** Gemini or ChatGPT for drafts, Canva or CapCut for visuals.',
+            '3. **Convert:** a Stripe or PayPal payment link in every reply, plus 3 saved follow-up templates.',
+            '4. **Deliver:** reuse one checklist, then send a review request the same day.',
+            'Automate only what you repeat weekly — templates and scheduling (Buffer, Meta Business Suite) are enough to start.'
+          ].join('\n');
+        }
+
+        return [
+          '**Here is the fastest way to move on that:**',
+          '1. **Narrow it:** who exactly is this for, and what result do they want?',
+          '2. **Package it:** one offer, one price, one clear promise.',
+          '3. **Test it:** talk to 5 potential buyers today and ask what they would pay.',
+          '4. **Ship daily:** post one piece of proof-of-work and follow up with every lead.',
+          'Tip: type your niche into the generator above for a full blueprint, or connect a free Gemini key for custom AI answers.'
+        ].join('\n');
+      }
+
+      /* ---------- Blueprint generator ---------- */
+
+      function renderBlueprint(html, isDemo) {
+        const resultBox = $('result-box');
+        const status = $('result-status');
+        status.textContent = isDemo ? 'Sample Blueprint · Demo Mode' : 'Gemini Blueprint Ready';
+        status.classList.toggle('is-demo', isDemo);
+        $('demo-note').hidden = !isDemo;
+        $('ai-content').replaceChildren(sanitizeHtml(html.replace(/```html|```/gi, '').trim()));
+        resultBox.hidden = false;
+        resultBox.classList.remove('is-visible');
+        void resultBox.offsetWidth;
+        resultBox.classList.add('is-visible');
+        resultBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+
+      async function generateBlueprint() {
+        const nicheInput = $('niche-input');
+        const niche = nicheInput.value.replace(/\s+/g, ' ').trim();
+        const goal = $('goal-input').value;
+        if (!niche) { toast('Type a niche or idea in the box above, then press Generate Blueprint.', 'info'); nicheInput.focus(); return; }
+
+        const mode = getMode();
+        const btn = $('generate-btn');
+        const originalMarkup = btn.innerHTML;
+
+        btn.disabled = true;
+        btn.innerHTML = '<span class="spinner" aria-hidden="true"></span><span>Generating…</span>';
+
+        const prompt = [
+          'You are BizPilot AI, an elite startup founder and viral growth strategist.',
+          `A user wants to build or grow a business in the niche: "${niche}".`,
+          `Their primary goal is: "${goal}".`,
+          'Provide a punchy, high-value blueprint formatted in clean HTML tags ONLY (use <h4>, <p>, <ul>, <li>, <strong> — do NOT wrap in ```html backticks):',
+          '1. Catchy Brand Name & One-Liner Pitch',
+          '2. Fastest Monetization Model (How to make the first $1,000 in 7 days)',
+          '3. 3 Viral TikTok/Reels Hooks (Exact scripts to get views fast)',
+          '4. Automated AI Workflow (How to run it with minimal effort)'
+        ].join('\n');
+
+        try {
+          if (mode === 'demo') {
+            await wait(700);
+            renderBlueprint(buildDemoBlueprint(niche, goal), true);
+            return;
+          }
+
+          if (credits <= 0) {
+            await wait(500);
+            renderBlueprint(buildDemoBlueprint(niche, goal), true);
+            toast('Free AI credits used up — showing a sample blueprint. Share for +1 credit.', 'info');
+            return;
+          }
+
+          let reply = null;
+          let isDemo = false;
+          try {
+            reply = await callAI(prompt);
+            credits -= 1;
+            store.set(STORAGE_KEYS.credits, String(credits));
+            updateUI();
+          } catch (err) {
+            // A blueprint is always delivered: if AI is unavailable for any reason,
+            // fall back to the built-in engine instead of showing an error.
+            isDemo = true;
+            if (err.code === 'INVALID_KEY') {
+              forgetApiKey();
+              toast('Your saved Gemini key was rejected by Google — switched to Demo mode and generated your blueprint with the built-in engine.', 'info');
+            } else if (mode === 'proxy') {
+              toast(`Shared AI is unavailable right now (${shortReason(err.message)}) — showing a sample blueprint instead.`, 'info');
+            } else {
+              toast(`Gemini is unavailable right now (${aiUnavailableReason(err)}) — showing a sample blueprint from the built-in engine instead.`, 'info');
+            }
+            await wait(500);
+            reply = buildDemoBlueprint(niche, goal);
+          }
+          renderBlueprint(reply, isDemo);
+        } catch (err) {
+          try {
+            renderBlueprint(buildDemoBlueprint(niche, goal), true);
+          } catch (fallbackErr) {
+            toast(`Could not show the blueprint: ${shortReason(err.message)}`, 'error');
+          }
+        } finally {
+          btn.disabled = false;
+          btn.innerHTML = originalMarkup;
+        }
+      }
+
+      /* ---------- Chat bot ---------- */
+
+      function scrollChat() {
+        const messages = $('chat-messages');
+        messages.scrollTop = messages.scrollHeight;
+      }
+
+      function appendUserMessage(text) {
+        const row = document.createElement('div');
+        row.className = 'msg msg-user';
+        const bubble = document.createElement('div');
+        bubble.className = 'bubble';
+        bubble.textContent = text;
+        row.appendChild(bubble);
+        $('chat-messages').appendChild(row);
+        scrollChat();
+      }
+
+      function appendBotMessage(rawText) {
+        const row = document.createElement('div');
+        row.className = 'msg msg-bot';
+        const bubble = document.createElement('div');
+        bubble.className = 'bubble';
+        bubble.innerHTML = formatBotText(rawText);
+        row.appendChild(bubble);
+        $('chat-messages').appendChild(row);
+        scrollChat();
+      }
+
+      function toggleChat(forceOpen) {
+        const win = $('chat-window');
+        const open = typeof forceOpen === 'boolean' ? forceOpen : win.hidden;
+        win.hidden = !open;
+        $('chat-toggle').setAttribute('aria-expanded', String(open));
+        if (open) {
+          scrollChat();
+          if (window.matchMedia('(min-width: 640px)').matches) {
+            window.setTimeout(() => $('chat-input').focus(), 80);
+          }
+        }
+      }
+
+      async function sendChatMessage(e) {
+        e.preventDefault();
+        const input = $('chat-input');
+        const text = input.value.trim();
+        if (!text) return;
+
+        appendUserMessage(text);
+        input.value = '';
+
+        const typing = document.createElement('div');
+        typing.className = 'msg msg-bot';
+        typing.innerHTML = '<div class="bubble typing" aria-label="BizPilot AI is typing"><span></span><span></span><span></span></div>';
+        $('chat-messages').appendChild(typing);
+        scrollChat();
+
+        const mode = getMode();
+        try {
+          let reply;
+          if (mode === 'demo') {
+            await wait(650);
+            reply = `${buildDemoReply(text)}\n\nDemo mode reply — connect a free Gemini key for full AI answers.`;
+          } else {
+            const prompt = `You are BizPilot Bot, a sharp, high-energy AI business assistant on the BizPilot website. Answer concisely (under 90 words), practically, and help the user make money or go viral. User asks: "${text}"`;
+            try {
+              reply = await callAI(prompt);
+            } catch (err) {
+              // Chat always answers: any AI failure falls back to the built-in assistant.
+              await wait(300);
+              if (err.code === 'INVALID_KEY') {
+                forgetApiKey();
+                reply = `Your saved Gemini key was rejected by Google, so I switched to *Demo mode*.\n\n${buildDemoReply(text)}\n\nReconnect a valid key anytime with “Set API Key” at the top.`;
+              } else if (mode === 'proxy') {
+                reply = `Shared AI is busy right now, so here is a quick answer from the built-in assistant:\n\n${buildDemoReply(text)}`;
+              } else {
+                reply = `Gemini isn't available right now (${aiUnavailableReason(err)}), so here is a quick answer from the built-in assistant:\n\n${buildDemoReply(text)}`;
+              }
+            }
+          }
+          typing.remove();
+          appendBotMessage(reply);
+        } catch (err) {
+          typing.remove();
+          appendBotMessage(buildDemoReply(text));
+        }
+      }
+
+      /* ---------- Share & referral credit ---------- */
+
+      function legacyCopy(text) {
+        const area = document.createElement('textarea');
+        area.value = text;
+        area.setAttribute('readonly', '');
+        area.style.position = 'fixed';
+        area.style.top = '-1000px';
+        area.style.opacity = '0';
+        document.body.appendChild(area);
+        area.select();
+        let ok = false;
+        try { ok = document.execCommand('copy'); } catch { ok = false; }
+        area.remove();
+        return ok;
+      }
+
+      async function shareBlueprint() {
+        const shareText = `I just generated a viral business blueprint in 10 seconds with BizPilot AI! ${window.location.href}`;
+        let copied = false;
+        try {
+          if (navigator.clipboard && window.isSecureContext) {
+            await navigator.clipboard.writeText(shareText);
+            copied = true;
+          }
+        } catch { copied = false; }
+        if (!copied) copied = legacyCopy(shareText);
+
+        // Capped to once per day so the referral bonus can't be farmed by clicking repeatedly.
+        const today = new Date().toDateString();
+        const alreadyClaimed = store.get(STORAGE_KEYS.lastShare) === today;
+
+        if (!alreadyClaimed) {
+          credits += SHARE_BONUS;
+          store.set(STORAGE_KEYS.credits, String(credits));
+          store.set(STORAGE_KEYS.lastShare, today);
+          updateUI();
+          toast(copied ? 'Link copied — +1 free credit added!' : '+1 free credit added, but copying failed — copy the page URL to share.', 'success');
+        } else {
+          toast(copied ? 'Link copied — bonus credit already claimed today.' : 'Bonus credit already claimed today — come back tomorrow!', 'info');
+        }
+        closeModal('upgrade-modal');
+      }
+
+      /* ---------- Scroll reveal ---------- */
+
+      function initReveal() {
+        const items = document.querySelectorAll('.reveal');
+        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!('IntersectionObserver' in window) || reduceMotion) {
+          items.forEach((el) => el.classList.add('in'));
+          return;
+        }
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('in');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        items.forEach((el) => observer.observe(el));
+      }
+
+      /* ---------- Init ---------- */
+
+      function init() {
+        $('year').textContent = String(new Date().getFullYear());
+        updateUI();
+
+        $('generator-form').addEventListener('submit', (e) => { e.preventDefault(); generateBlueprint(); });
+        $('share-btn').addEventListener('click', shareBlueprint);
+        $('modal-share-btn').addEventListener('click', shareBlueprint);
+
+        $('key-status-btn').addEventListener('click', () => openModal('key-modal'));
+        $('nav-upgrade-btn').addEventListener('click', () => openModal('upgrade-modal'));
+        $('save-key-btn').addEventListener('click', saveApiKey);
+        $('api-key-input').addEventListener('keydown', (e) => {
+          if (e.key === 'Enter') { e.preventDefault(); saveApiKey(); }
+        });
+
+        document.querySelectorAll('[data-open]').forEach((el) => {
+          el.addEventListener('click', () => openModal(el.dataset.open));
+        });
+        document.querySelectorAll('[data-close]').forEach((el) => {
+          el.addEventListener('click', () => closeModal(el.dataset.close));
+        });
+        document.querySelectorAll('.modal').forEach((modal) => {
+          modal.addEventListener('mousedown', (e) => { if (e.target === modal) closeModal(modal.id); });
+        });
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape') document.querySelectorAll('.modal.is-open').forEach((m) => closeModal(m.id));
+        });
+
+        document.querySelectorAll('[data-focus-generator]').forEach((el) => {
+          el.addEventListener('click', () => {
+            const input = $('niche-input');
+            input.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            window.setTimeout(() => input.focus({ preventScroll: true }), 400);
+          });
+        });
+
+        $('chat-toggle').addEventListener('click', () => toggleChat());
+        $('chat-close').addEventListener('click', () => toggleChat(false));
+        $('chat-form').addEventListener('submit', sendChatMessage);
+
+        verifySavedKey();
+        initReveal();
+      }
+
+      init();
+    })();
+  </script>
+</body>
+</html>
